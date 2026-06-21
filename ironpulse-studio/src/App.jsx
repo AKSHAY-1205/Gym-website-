@@ -9,7 +9,7 @@ import Footer from "./sections/Footer";
 
 function App() {
   return (
-    <main className="min-h-screen bg-[#F7F7F3] text-[#161616]">
+    <main className="ip-dark-site min-h-screen bg-[#080808] text-[#F7F7F3]">
       <Navbar />
       <Hero />
       <Training />
